@@ -1,4 +1,4 @@
-## Planned engine features
+## Planned Engine Features
 * **Additional buttons;**
   * **X Y Z  L R  Select**
 
