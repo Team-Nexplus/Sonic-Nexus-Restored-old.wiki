@@ -1,4 +1,4 @@
-## Welcome to the Sonic Nexus Restored Wiki
+**Welcome to the Sonic Nexus Restored Wiki**
 
 ### Things to look at:
 
